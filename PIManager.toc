@@ -1,0 +1,10 @@
+## Interface: 120005
+## Title: PIManager
+## IconTexture: Interface\Icons\spell_holy_powerinfusion
+## Notes: Power Infusion target manager for priests
+## Author: Knid
+## Version: 1.0.0
+## SavedVariables: PIManagerDB
+
+Locales.lua
+PIManager.lua
